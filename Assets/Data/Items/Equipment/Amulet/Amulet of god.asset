@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b48597a35efbe554093d7b5b74113ef4, type: 3}
+  m_Name: Amulet of god
+  m_EditorClassIdentifier: 
+  itemType: 1
+  itemName: "\u795E\u4E4B\u62A4\u8EAB\u7B26"
+  itemIcon: {fileID: -245851270, guid: a9ca9a41598dd2e44b125928045c518f, type: 3}
+  itemId: 9e13b77f823866f44948e5c66af0959e
+  dropChance: 15
+  equipmentType: 2
+  itemCooldown: 0
+  itemEffects:
+  - {fileID: 11400000, guid: 25e960cd43093244e8bda887166f85a9, type: 2}
+  strength: 5
+  agility: 5
+  intelligence: 5
+  vitality: 5
+  damage: 5
+  critChance: 10
+  critPower: 0
+  health: 20
+  armor: 0
+  evasion: 0
+  magicResistance: 15
+  fireDamage: 0
+  iceDamage: 0
+  lightingDamage: 10
+  craftingMaterials:
+  - data: {fileID: 11400000, guid: e2a7e3abf04031341baa8fa82bdf350b, type: 2}
+    stackSize: 2
+  - data: {fileID: 11400000, guid: 7c0a268b5fc89fc419f0e2a30bf11d87, type: 2}
+    stackSize: 20

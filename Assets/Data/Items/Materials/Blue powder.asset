@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec442ee6c664f8d40b2002ce011f1364, type: 3}
+  m_Name: Blue powder
+  m_EditorClassIdentifier: 
+  itemType: 0
+  itemName: "\u84DD\u8272\u7C89\u5C18"
+  itemIcon: {fileID: -1333842718, guid: a9ca9a41598dd2e44b125928045c518f, type: 3}
+  itemId: 658aee1323b618548bf10af5c33632a8
+  dropChance: 15

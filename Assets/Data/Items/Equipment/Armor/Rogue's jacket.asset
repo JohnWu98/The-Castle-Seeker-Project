@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b48597a35efbe554093d7b5b74113ef4, type: 3}
+  m_Name: Rogue's jacket
+  m_EditorClassIdentifier: 
+  itemType: 1
+  itemName: "\u6E38\u4FA0\u98CE\u8863"
+  itemIcon: {fileID: 957708663, guid: a9ca9a41598dd2e44b125928045c518f, type: 3}
+  itemId: 67bbad543a123b84e9a771dcb7e2e2f6
+  dropChance: 20
+  equipmentType: 1
+  itemCooldown: 0
+  itemEffects:
+  - {fileID: 11400000, guid: 231d21fafa54654408f2e7d863ad2d2d, type: 2}
+  strength: 0
+  agility: 8
+  intelligence: 0
+  vitality: 5
+  damage: 5
+  critChance: 20
+  critPower: 10
+  health: 25
+  armor: 5
+  evasion: 10
+  magicResistance: 0
+  fireDamage: 0
+  iceDamage: 0
+  lightingDamage: 0
+  craftingMaterials:
+  - data: {fileID: 11400000, guid: 92eb5283089a6e345ab47abd9e998846, type: 2}
+    stackSize: 3
+  - data: {fileID: 11400000, guid: e2a7e3abf04031341baa8fa82bdf350b, type: 2}
+    stackSize: 10
+  - data: {fileID: 11400000, guid: 9d9b5471fffe18e4f83cd901127f4880, type: 2}
+    stackSize: 3

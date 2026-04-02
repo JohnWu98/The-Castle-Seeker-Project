@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7a89e433efa20d49b15cc3cb202baad, type: 3}
+  m_Name: Ice and Fire effect
+  m_EditorClassIdentifier: 
+  effectDescription: "\u7B2C\u4E09\u6B21\u653B\u51FB\u65F6\u9644\u52A0\u51B0\u4E0E\u706B\u7684\u6548\u679C"
+  iceAndFirePrefab: {fileID: 8383048462209701859, guid: 62aa10d52f5bbc747b6ef4ade73fefc6, type: 3}
+  xVelocity: 15

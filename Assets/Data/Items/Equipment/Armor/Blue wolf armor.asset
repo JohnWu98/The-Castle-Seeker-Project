@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b48597a35efbe554093d7b5b74113ef4, type: 3}
+  m_Name: Blue wolf armor
+  m_EditorClassIdentifier: 
+  itemType: 1
+  itemName: "\u84DD\u72FC\u6CD5\u888D"
+  itemIcon: {fileID: 288293509, guid: a9ca9a41598dd2e44b125928045c518f, type: 3}
+  itemId: e71cba38cc9ff924d89a2697a518650f
+  dropChance: 15
+  equipmentType: 1
+  itemCooldown: 0
+  itemEffects:
+  - {fileID: 11400000, guid: 84889a49af11da44c89f888d269ef1a9, type: 2}
+  strength: 0
+  agility: 0
+  intelligence: 8
+  vitality: 5
+  damage: 5
+  critChance: 10
+  critPower: 0
+  health: 25
+  armor: 5
+  evasion: 0
+  magicResistance: 20
+  fireDamage: 0
+  iceDamage: 0
+  lightingDamage: 0
+  craftingMaterials:
+  - data: {fileID: 11400000, guid: 92eb5283089a6e345ab47abd9e998846, type: 2}
+    stackSize: 3
+  - data: {fileID: 11400000, guid: e2a7e3abf04031341baa8fa82bdf350b, type: 2}
+    stackSize: 10
+  - data: {fileID: 11400000, guid: 658aee1323b618548bf10af5c33632a8, type: 2}
+    stackSize: 3

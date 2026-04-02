@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Player
+  - Enemy
+  - Sword
+  - Item
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3587894031
+    locked: 0
+  - name: Ground
+    uniqueID: 721945607
+    locked: 0
+  - name: Checkpoint
+    uniqueID: 3690717785
+    locked: 0
+  - name: Item
+    uniqueID: 1975911633
+    locked: 0
+  - name: Enemy
+    uniqueID: 2918364807
+    locked: 0
+  - name: Player
+    uniqueID: 1619114095
+    locked: 0
+  - name: FX
+    uniqueID: 3828149681
+    locked: 0
